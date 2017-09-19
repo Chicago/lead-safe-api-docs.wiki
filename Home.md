@@ -9,6 +9,5 @@
 | This will implement a mandatory security token which must be passed to the API before a result will be passed back to the hospital. For each transaction, the security token and timestamp for each transaction must be logged. Smoke testing should be conducted. ||
 | ROBUST ERROR HANDLING         |      v1.0.0-rc1     |
 | Add robust error messages to clearly communicate any errors, issues, or if data is not yet available. All errors should be returned through HTTP Status Codes communicated in the API.  ||
-
 | TESTING                       |     v1.0.0      |
 | Conduct load and soak testing to ensure the API and surrounding infrastructure can tolerate high and sustained demands from the API that are outside normal expectations. All testing to this point has been basic “smoke” testing. ||
